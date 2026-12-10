@@ -28,7 +28,7 @@ async def test_project(dut):
     await RisingEdge(dut.clk)
 
     # Define x1 stimulus sequence (bit 0 of ui_in)
-    x1_sequence = [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]
+    x1_sequence = [0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 0]
 
     for x1 in x1_sequence:
         dut.ui_in[0].value = x1
